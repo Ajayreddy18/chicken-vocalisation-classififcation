@@ -1,0 +1,762 @@
+[
+  {
+    "question": "What is poultry farming?",
+    "answer": "Raising domesticated birds like chickens, ducks, turkeys for meat and eggs."
+  },
+  {
+    "question": "Is poultry farming a good business in India?",
+    "answer": "Yes, due to rising meat and egg consumption and low initial investment."
+  },
+  {
+    "question": "What are the types of poultry farming?",
+    "answer": "Broiler (meat), Layer (egg), Breeder (reproduction), and Mixed."
+  },
+  {
+    "question": "What breeds are good for broiler farming?",
+    "answer": "Cobb 500, Ross 308, and Hubbard."
+  },
+  {
+    "question": "What breeds are good for layer farming?",
+    "answer": "ISA Brown, White Leghorn, Hy-Line."
+  },
+  {
+    "question": "What is backyard poultry?",
+    "answer": "Small-scale poultry farming in rural or semi-urban homes for personal or local consumption."
+  },
+  {
+    "question": "What licenses are needed to start a poultry farm?",
+    "answer": "Local Panchayat/NOC, FSSAI license, pollution clearance, and GST if applicable."
+  },
+  {
+    "question": "What is the scope for export in poultry?",
+    "answer": "Export opportunities to Middle East, Africa, and South East Asia."
+  },
+  {
+    "question": "Is organic poultry farming profitable?",
+    "answer": "Yes, it demands higher prices but has niche customers."
+  },
+  {
+    "question": "What is the current market price of chicken in India?",
+    "answer": "Varies between ₹100–₹200/kg depending on region and season."
+  },
+  {
+    "question": "How much land is needed for 1000 birds?",
+    "answer": "About 1000–1500 sq. ft for broilers; 2000 sq. ft for layers."
+  },
+  {
+    "question": "Should I use deep litter or cage system?",
+    "answer": "Deep litter is common for broilers; cages are preferred for layers."
+  },
+  {
+    "question": "What materials are used to build a poultry shed?",
+    "answer": "Brick, bamboo, GI sheets, asbestos-free roofing."
+  },
+  {
+    "question": "What should be the direction of the shed?",
+    "answer": "East–West to reduce heat exposure."
+  },
+  {
+    "question": "How much ventilation is needed in a poultry house?",
+    "answer": "1 square foot per 10 birds of opening is recommended."
+  },
+  {
+    "question": "Do I need electricity backup?",
+    "answer": "Yes, especially for brooding (heating chicks) and lighting."
+  },
+  {
+    "question": "How much does a poultry shed cost?",
+    "answer": "₹150–₹250 per sq. ft depending on materials and location."
+  },
+  {
+    "question": "Can solar power be used?",
+    "answer": "Yes, for lighting, water heating, and small equipment."
+  },
+  {
+    "question": "What is a brooder?",
+    "answer": "A heated enclosure to raise chicks until they can regulate body temperature."
+  },
+  {
+    "question": "How long are chicks kept in the brooder?",
+    "answer": "Typically 2–3 weeks."
+  },
+  {
+    "question": "What is the cost of raising a broiler to market weight?",
+    "answer": "₹90–₹110 per bird including all costs."
+  },
+  {
+    "question": "How much does feed cost?",
+    "answer": "Around ₹30–₹35 per broiler; for layers, ₹250–₹300 per month for 10 birds."
+  },
+  {
+    "question": "What is the cost of 1 day-old chick?",
+    "answer": "₹20–₹25 for broiler, ₹30–₹35 for layer."
+  },
+  {
+    "question": "What is the ROI in poultry farming?",
+    "answer": "15–30% typically, depending on scale and management."
+  },
+  {
+    "question": "What are the hidden costs?",
+    "answer": "Mortality, disease treatment, electricity, water usage, and waste disposal."
+  },
+  {
+    "question": "What is the breakeven point in poultry farming?",
+    "answer": "Usually within 2–3 cycles (~6 months)."
+  },
+  {
+    "question": "Can I get a bank loan?",
+    "answer": "Yes, through NABARD or Mudra Yojana schemes."
+  },
+  {
+    "question": "What is a good flock size to start with?",
+    "answer": "500–1000 birds for broilers; 250–500 for layers."
+  },
+  {
+    "question": "Can I get government subsidies?",
+    "answer": "Yes, under schemes like National Livestock Mission."
+  },
+  {
+    "question": "Should I use a cost-per-bird calculation for planning?",
+    "answer": "Yes, it’s essential for profit estimation."
+  },
+  {
+    "question": "What do chickens eat?",
+    "answer": "Commercial poultry feed, corn, soybean meal, grit, and greens."
+  },
+  {
+    "question": "How often should chickens be fed?",
+    "answer": "Twice a day; ensure feed is always available for broilers."
+  },
+  {
+    "question": "What is FCR (Feed Conversion Ratio)?",
+    "answer": "The ratio of feed consumed to weight gained. Ideal: 1.6–1.8 for broilers."
+  },
+  {
+    "question": "Is home-made feed effective?",
+    "answer": "It can be, but must meet protein, calcium, and energy requirements."
+  },
+  {
+    "question": "How much water does a chicken drink per day?",
+    "answer": "About 250–300 ml per day."
+  },
+  {
+    "question": "Should water be medicated?",
+    "answer": "Only as advised by a vet; clean water is essential."
+  },
+  {
+    "question": "What vitamins do poultry need?",
+    "answer": "A, D3, E, K, and B-complex, often added through premix."
+  },
+  {
+    "question": "Can I use kitchen waste for feed?",
+    "answer": "Only small amounts, and it must be clean and not spoiled."
+  },
+  {
+    "question": "What feed is best for layers?",
+    "answer": "Layer mash or pellets with high calcium and protein."
+  },
+  {
+    "question": "Is deworming necessary?",
+    "answer": "Yes, every 2–3 months."
+  },
+  {
+    "question": "What are common poultry diseases?",
+    "answer": "Newcastle, Marek’s, Coccidiosis, Fowl Cholera, Gumboro."
+  },
+  {
+    "question": "How do I prevent disease?",
+    "answer": "Biosecurity, regular vaccination, clean feed/water, and proper sanitation."
+  },
+  {
+    "question": "What is vaccination schedule for broilers?",
+    "answer": "Day 1 (IBD, Marek), Day 5 (ND), Day 14 (IBD booster), etc."
+  },
+  {
+    "question": "What is the mortality rate in broilers?",
+    "answer": "Ideally <5%; above 10% is problematic."
+  },
+  {
+    "question": "How to treat diarrhea in chickens?",
+    "answer": "Isolate, give electrolyte water, and consult a vet."
+  },
+  {
+    "question": "Why are chickens sneezing?",
+    "answer": "Could be due to respiratory infection or poor ventilation."
+  },
+  {
+    "question": "What is the cause of sudden death?",
+    "answer": "Heart attack due to fast growth, disease, or stress."
+  },
+  {
+    "question": "Why do chickens peck each other?",
+    "answer": "Stress, overcrowding, or lack of nutrients."
+  },
+  {
+    "question": "Are antibiotics needed?",
+    "answer": "Only under veterinary supervision."
+  },
+  {
+    "question": "How to handle dead birds?",
+    "answer": "Dispose by deep burial or incineration, never in open."
+  },
+    {
+      "question": "At what age do hens lay eggs?",
+      "answer": "Around 18–20 weeks."
+    },
+    {
+      "question": "How many eggs does a hen lay per year?",
+      "answer": "250–300 eggs."
+    },
+    {
+      "question": "Do hens need roosters to lay eggs?",
+      "answer": "No, only for fertilized eggs."
+    },
+    {
+      "question": "Why has egg production dropped?",
+      "answer": "Age, disease, nutrition deficiency, or stress."
+    },
+    {
+      "question": "How long do layers lay eggs?",
+      "answer": "Up to 72–80 weeks with proper care."
+    },
+    {
+      "question": "What is molting?",
+      "answer": "Natural shedding of feathers and temporary stop in laying."
+    },
+    {
+      "question": "Can egg production be boosted naturally?",
+      "answer": "Yes, through proper lighting, protein, and stress management."
+    },
+    {
+      "question": "How to store eggs safely?",
+      "answer": "Keep in cool, dry place or refrigerate."
+    },
+    {
+      "question": "What size of eggs are marketable?",
+      "answer": "Medium (50-60g) and large (60-70g) are preferred."
+    },
+    {
+      "question": "How to reduce cracked eggs?",
+      "answer": "Use soft bedding and gentle egg collection."
+    },
+    {
+      "question": "What is ideal temperature for chicks?",
+      "answer": "32–35°C for first week, reducing weekly."
+    },
+    {
+      "question": "How to keep poultry warm in winter?",
+      "answer": "Brooders, insulation, deep litter bedding."
+    },
+    {
+      "question": "How to cool poultry in summer?",
+      "answer": "Fans, sprinklers, and proper ventilation."
+    },
+    {
+      "question": "What humidity is ideal?",
+      "answer": "60–70% for chicks; avoid excessive moisture."
+    },
+    {
+      "question": "How to measure poultry house temperature?",
+      "answer": "Digital thermometers or infrared sensors."
+    },
+    {
+      "question": "Can extreme temperature affect mortality?",
+      "answer": "Yes, especially heat strokes in summer."
+    },
+    {
+      "question": "Should poultry houses be raised?",
+      "answer": "Yes, 2–3 ft from ground for airflow and drainage."
+    },
+    {
+      "question": "Can wind direction affect poultry health?",
+      "answer": "Yes, wind should not blow directly on birds."
+    },
+    {
+      "question": "Should light be used at night?",
+      "answer": "For broilers and layers, 16 hours of light is ideal."
+    },
+    {
+      "question": "How to manage ammonia odor?",
+      "answer": "Proper ventilation and regular litter change."
+    },
+    {
+      "question": "What are common risks in poultry farming?",
+      "answer": "Disease outbreak, market fluctuation, feed quality, theft."
+    },
+    {
+      "question": "How to reduce bird mortality?",
+      "answer": "Vaccination, clean water, space, and ventilation."
+    },
+    {
+      "question": "Is poultry farming climate-sensitive?",
+      "answer": "Yes, heat and cold stress can reduce productivity."
+    },
+    {
+      "question": "What is biosecurity?",
+      "answer": "Practices that prevent disease entry—footbaths, controlled entry, etc."
+    },
+    {
+      "question": "How to control rodents and pests?",
+      "answer": "Traps, poison (safely), clean surroundings."
+    },
+    {
+      "question": "Is insurance available for poultry?",
+      "answer": "Yes, from NABARD or private insurers."
+    },
+    {
+      "question": "What is culling?",
+      "answer": "Removing unproductive or sick birds."
+    },
+    {
+      "question": "Should birds be quarantined after purchase?",
+      "answer": "Yes, 7–14 days observation before mixing with existing flock."
+    },
+    {
+      "question": "How often should litter be changed?",
+      "answer": "Every 2 weeks or sooner if wet."
+    },
+    {
+      "question": "Is AI (bird flu) a concern?",
+      "answer": "Yes, follow strict hygiene and report symptoms immediately."
+    },
+    {
+      "question": "How to sell poultry products?",
+      "answer": "Local markets, hotels, retailers, wholesalers."
+    },
+    {
+      "question": "Should I go for contract farming?",
+      "answer": "Safer for beginners; companies provide chicks, feed, and buyback."
+    },
+    {
+      "question": "What is vertical integration in poultry?",
+      "answer": "Owning multiple stages: hatchery, feed mill, farm, and processing."
+    },
+    {
+      "question": "Can poultry farming be done with other farming?",
+      "answer": "Yes, like fish farming, goat, or cattle."
+    },
+    {
+      "question": "Is branding important?",
+      "answer": "Yes, especially for niche/organic poultry products."
+    },
+    {
+      "question": "What is cold chain in poultry?",
+      "answer": "Refrigerated transport and storage for meat and eggs."
+    },
+    {
+      "question": "How to track poultry performance?",
+      "answer": "Maintain daily logs: weight, feed, temperature, mortality."
+    },
+    {
+      "question": "Can I automate a poultry farm?",
+      "answer": "Yes, with feeders, drinkers, temperature controllers."
+    },
+    {
+      "question": "Is record-keeping necessary?",
+      "answer": "Absolutely, for health, finance, and productivity tracking."
+    },
+    {
+      "question": "Where to learn poultry farming?",
+      "answer": "Krishi Vigyan Kendras, YouTube, Agri Colleges, online courses."
+    },
+      {
+        "question": "What is poultry breeding?",
+        "answer": "Breeding birds to improve traits like egg production, meat yield, and disease resistance."
+      },
+      {
+        "question": "What is the difference between natural and artificial incubation?",
+        "answer": "Natural uses broody hens; artificial uses machines (incubators) for controlled hatching."
+      },
+      {
+        "question": "What is the incubation period for chicken eggs?",
+        "answer": "21 days."
+      },
+      {
+        "question": "What temperature is required for incubation?",
+        "answer": "99.5°F (37.5°C)."
+      },
+      {
+        "question": "What humidity is ideal for hatching eggs?",
+        "answer": "50–55% for the first 18 days; 65–70% during the last 3 days."
+      },
+      {
+        "question": "How often should eggs be turned during incubation?",
+        "answer": "At least 3–5 times daily until day 18."
+      },
+      {
+        "question": "Can I hatch eggs from supermarket?",
+        "answer": "Unlikely—they’re not fertilized."
+      },
+      {
+        "question": "How many eggs can one incubator handle?",
+        "answer": "Varies—small incubators (30–50 eggs), large ones (1000+ eggs)."
+      },
+      {
+        "question": "How to know if an egg is fertilized?",
+        "answer": "Use candling by day 7 to check embryo development."
+      },
+      {
+        "question": "What is sexing in poultry?",
+        "answer": "Identifying the gender of chicks; important for broiler and layer segregation."
+      },
+      {
+        "question": "Why is record-keeping important?",
+        "answer": "Helps track performance, reduce losses, and make data-driven decisions."
+      },
+      {
+        "question": "What records should I maintain?",
+        "answer": "Mortality, feed intake, vaccinations, weight gain, egg production, expenses, sales."
+      },
+      {
+        "question": "What is a feed conversion record?",
+        "answer": "Tracks how much feed is consumed to gain a certain weight."
+      },
+      {
+        "question": "What is a laying percentage?",
+        "answer": "(Laying hens/Total hens) x 100 — shows productivity."
+      },
+      {
+        "question": "What tools help with record-keeping?",
+        "answer": "Spreadsheets, notebooks, or poultry farm apps."
+      },
+      {
+        "question": "How often should data be entered?",
+        "answer": "Daily."
+      },
+      {
+        "question": "How long to keep poultry records?",
+        "answer": "At least one year; longer for legal/financial audits."
+      },
+      {
+        "question": "Can I use farm management software?",
+        "answer": "Yes, many options exist like FarmWizard, PoultryPal, etc."
+      },
+      {
+        "question": "Should I track vaccination schedules?",
+        "answer": "Yes, to ensure timely protection."
+      },
+      {
+        "question": "How to calculate cost per bird?",
+        "answer": "(Total expenses / Total birds raised) = Cost per bird."
+      },
+      {
+        "question": "What is Newcastle disease?",
+        "answer": "A viral disease causing respiratory and neurological symptoms."
+      },
+      {
+        "question": "What is Coccidiosis?",
+        "answer": "A parasitic disease that affects intestines; common in poor hygiene."
+      },
+      {
+        "question": "What is Marek's disease?",
+        "answer": "A viral disease causing tumors and paralysis; vaccination is key."
+      },
+      {
+        "question": "What is Gumboro disease?",
+        "answer": "Also called IBD (Infectious Bursal Disease); affects immunity in young birds."
+      },
+      {
+        "question": "How to prevent respiratory diseases?",
+        "answer": "Good ventilation, low dust, vaccination, and clean water."
+      },
+      {
+        "question": "What is Mycoplasma?",
+        "answer": "A bacterial infection causing chronic respiratory disease."
+      },
+      {
+        "question": "What to do during an outbreak?",
+        "answer": "Isolate infected birds, disinfect the area, consult a vet."
+      },
+      {
+        "question": "How to manage parasitic infections?",
+        "answer": "Use dewormers and rotate pasture or bedding."
+      },
+      {
+        "question": "Can diseases be spread by humans?",
+        "answer": "Yes, through shoes, hands, equipment (called mechanical vectors)."
+      },
+      {
+        "question": "How often should birds be examined?",
+        "answer": "Weekly checkups help detect early signs of illness."
+      },
+      {
+        "question": "How to protect poultry in rainy season?",
+        "answer": "Use raised platforms, avoid water stagnation, ensure dry feed."
+      },
+      {
+        "question": "What are winter challenges?",
+        "answer": "Cold stress, reduced water intake, slower growth."
+      },
+      {
+        "question": "How to manage cold stress?",
+        "answer": "Use heaters, close gaps, add vitamin supplements."
+      },
+      {
+        "question": "What problems arise in summer?",
+        "answer": "Heatstroke, dehydration, reduced feed intake."
+      },
+      {
+        "question": "How to handle high temperatures?",
+        "answer": "Coolers, extra water lines, fans, electrolytes."
+      },
+      {
+        "question": "Do birds eat less in summer?",
+        "answer": "Yes, feed during early morning and late evening instead."
+      },
+      {
+        "question": "How to boost immunity in changing weather?",
+        "answer": "Use vitamin C, probiotics, and stress relievers in water."
+      },
+      {
+        "question": "Do layers lay fewer eggs in winter?",
+        "answer": "Yes, due to shorter daylight; use artificial lights to maintain 16-hour light period."
+      },
+      {
+        "question": "What lighting is best in winter?",
+        "answer": "Warm white LED or CFLs for 16 hours daily."
+      },
+      {
+        "question": "What flooring works best in all seasons?",
+        "answer": "Deep litter with sawdust or rice husk, 4–6 inches thick."
+      },
+      {
+        "question": "What is feed formulation?",
+        "answer": "Creating a balanced diet for birds based on protein, energy, and minerals."
+      },
+      {
+        "question": "Can I use rice bran as feed?",
+        "answer": "Yes, but balance it with protein sources."
+      },
+      {
+        "question": "What is pre-starter feed?",
+        "answer": "High-protein feed for chicks (0–10 days)."
+      },
+      {
+        "question": "What is grower feed?",
+        "answer": "Feed used during the growth phase (3–6 weeks for broilers)."
+      },
+      {
+        "question": "What is finisher feed?",
+        "answer": "Feed given before marketing (last 5–7 days) to increase weight."
+      },
+      {
+        "question": "Can I mix my own feed?",
+        "answer": "Yes, if you know nutritional requirements and ingredients."
+      },
+      {
+        "question": "What are feed additives?",
+        "answer": "Supplements like vitamins, enzymes, probiotics, or growth promoters."
+      },
+      {
+        "question": "Is automatic feeding helpful?",
+        "answer": "Yes, reduces labor and ensures uniform feed distribution."
+      },
+      {
+        "question": "What is grit and why is it needed?",
+        "answer": "Small stones that help birds grind food in their gizzard."
+      },
+      {
+        "question": "How to reduce feed wastage?",
+        "answer": "Use proper feeders, don't overfill, and maintain feeding schedules."
+      },
+        {
+          "question": "What is biosecurity?",
+          "answer": "Measures to prevent disease entry and spread on a farm."
+        },
+        {
+          "question": "How often to sanitize feeders and drinkers?",
+          "answer": "Daily or at least 3 times a week."
+        },
+        {
+          "question": "Should workers wear farm-only clothes?",
+          "answer": "Yes, to avoid contamination from outside."
+        },
+        {
+          "question": "Is foot dipping important?",
+          "answer": "Yes, with disinfectant at every shed entrance."
+        },
+        {
+          "question": "Can pets be allowed in poultry farms?",
+          "answer": "No, they may carry disease."
+        },
+        {
+          "question": "How to reduce ammonia in litter?",
+          "answer": "Regular stirring, absorbents like lime or zeolite, and ventilation."
+        },
+        {
+          "question": "How to dispose of poultry waste?",
+          "answer": "Composting or biogas production; don’t dump it openly."
+        },
+        {
+          "question": "How often should litter be changed?",
+          "answer": "Every 4–6 weeks depending on moisture."
+        },
+        {
+          "question": "What is dry-cleaning in poultry hygiene?",
+          "answer": "Removing all manure, litter, dust before wet cleaning and disinfection."
+        },
+        {
+          "question": "Should I have a farm entry logbook?",
+          "answer": "Yes, to trace visitors and disease risks."
+        },
+        {
+          "question": "Where can I sell poultry?",
+          "answer": "Local markets, butcher shops, hotels, restaurants, and online."
+        },
+        {
+          "question": "Should I sell live or processed birds?",
+          "answer": "Live is easier; processed gives better margins but needs license."
+        },
+        {
+          "question": "What’s the advantage of bulk contracts?",
+          "answer": "Consistent demand and less market risk."
+        },
+        {
+          "question": "How to find customers for eggs?",
+          "answer": "Target bakeries, hostels, shops, hotels."
+        },
+        {
+          "question": "Can social media help in sales?",
+          "answer": "Yes, especially for branding and B2C sales."
+        },
+        {
+          "question": "How to differentiate my brand?",
+          "answer": "Highlight health, hygiene, farm-fresh, or organic practices."
+        },
+        {
+          "question": "What is direct-to-consumer poultry?",
+          "answer": "Selling directly via online orders, phone, or home delivery."
+        },
+        {
+          "question": "Can I run a subscription egg model?",
+          "answer": "Yes, weekly/monthly plans for regular customers."
+        },
+        {
+          "question": "Should I pack and label eggs?",
+          "answer": "Yes, adds professionalism and builds trust."
+        },
+        {
+          "question": "What value-added products can I offer?",
+          "answer": "Pickled eggs, smoked meat, manure compost, processed chicken."
+        },
+        {
+          "question": "What automation is possible in poultry?",
+          "answer": "Feeding, watering, temperature control, lighting."
+        },
+        {
+          "question": "What sensors can help poultry farms?",
+          "answer": "Temperature, humidity, ammonia, motion sensors."
+        },
+        {
+          "question": "Can AI be used in poultry?",
+          "answer": "Yes—for disease detection, weight tracking, feeding patterns."
+        },
+        {
+          "question": "Is solar power feasible?",
+          "answer": "Yes, for lighting, brooding, and water pumping."
+        },
+        {
+          "question": "What is IoT in poultry?",
+          "answer": "Internet of Things devices monitor farm conditions remotely."
+        },
+        {
+          "question": "Can drones be used in poultry?",
+          "answer": "Yes, for surveillance or area management."
+        },
+        {
+          "question": "Is rainwater harvesting useful?",
+          "answer": "Yes, for reducing water costs."
+        },
+        {
+          "question": "Can poultry farming be climate-smart?",
+          "answer": "Yes, through resource recycling, renewable energy, and smart feeding."
+        },
+        {
+          "question": "How to make poultry zero-waste?",
+          "answer": "Use litter for compost, feathers for craft/meals, and meat waste for biofuel."
+        },
+        {
+          "question": "Are there government initiatives for tech adoption?",
+          "answer": "Yes—look into AgriTech funding, startup schemes, and subsidies."
+        },
+        {
+          "question": "When should I scale my farm?",
+          "answer": "After 2–3 successful cycles and market understanding."
+        },
+        {
+          "question": "Should I own a hatchery?",
+          "answer": "Only if you're at large scale or want control over supply."
+        },
+        {
+          "question": "Can I franchise poultry farming?",
+          "answer": "Yes, many models exist like Suguna, Skylark, etc."
+        },
+        {
+          "question": "What is contract farming?",
+          "answer": "Company provides chicks, feed, buyback—farmer manages operations."
+        },
+        {
+          "question": "Is vertical integration profitable?",
+          "answer": "Yes, reduces dependency and increases margin."
+        },
+        {
+          "question": "How to raise investment?",
+          "answer": "Pitch deck, business plan, impact reports for investors or banks."
+        },
+        {
+          "question": "What’s a good scale for 1-acre land?",
+          "answer": "5000 broilers in cycles or 2000–3000 layers."
+        },
+        {
+          "question": "Can I add quails or ducks too?",
+          "answer": "Yes, they can co-exist with proper space and feed management."
+        },
+        {
+          "question": "Should I build a processing unit?",
+          "answer": "If you're doing large volumes or branding meat."
+        },
+        {
+          "question": "What is a good layer-to-rooster ratio?",
+          "answer": "10:1 for fertile egg production."
+        },
+        {
+          "question": "Do chickens need toys/enrichment?",
+          "answer": "Yes, reduces stress and pecking."
+        },
+        {
+          "question": "Why are my chicks dying at night?",
+          "answer": "Chilling, piling, lack of ventilation, or infection."
+        },
+        {
+          "question": "How to transport birds safely?",
+          "answer": "In crates with ventilation; avoid heat and overcrowding."
+        },
+        {
+          "question": "What is the life cycle of a broiler?",
+          "answer": "35–45 days from chick to market."
+        },
+        {
+          "question": "Can poultry survive without vaccines?",
+          "answer": "Risky—vaccines are preventive, not optional."
+        },
+        {
+          "question": "What is the shelf life of eggs?",
+          "answer": "Up to 3 weeks unrefrigerated, 5–6 weeks refrigerated."
+        },
+        {
+          "question": "Can I mix different bird types?",
+          "answer": "Not recommended—disease and dietary needs vary."
+        },
+        {
+          "question": "What is poultry litter made of?",
+          "answer": "Wood shavings, rice husk, or sawdust mixed with manure."
+        },
+        {
+          "question": "Is poultry smell an issue?",
+          "answer": "Manageable with good ventilation and litter management."
+        },
+        {
+          "question": "Should I join a poultry association?",
+          "answer": "Yes, for networking, training, and market access."
+        }  
+]

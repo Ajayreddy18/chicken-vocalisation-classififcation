@@ -1,0 +1,6 @@
+tensorflow
+numpy
+librosa
+matplotlib
+scikit-learn
+tqdm
